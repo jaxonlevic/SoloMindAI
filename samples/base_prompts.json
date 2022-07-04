@@ -1,0 +1,21 @@
+{
+  "locations": [
+    "misty riverwalk",
+    "downtown rooftop",
+    "quiet bookshop",
+    "breezy ferry terminal"
+  ],
+  "moods": [
+    "tired poet",
+    "soft-spoken dreamer",
+    "watchful loner",
+    "sparky tinkerer"
+  ],
+  "prompts": [
+    "Trace the path of neon reflections on wet pavement and imagine every reflection is a letter to yourself.",
+    "Write a message to the future version of your own day, describing what stayed the same and what slipped away.",
+    "Describe a midnight train that only you can hear, including the smell of the carriage and the rhythm of the wheels.",
+    "Sketch a conversation with the shadows of previous travelers, using only one-sentence replies.",
+    "Invent a ritual that turns a routine commute into a discovery hunt for tiny marvels."
+  ]
+}
