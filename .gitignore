@@ -1,0 +1,15 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Debug and log artifacts
+*.log
+samples/session_snapshot.json
+
+# Personal notes and env
+AGENTS.md
+.env
+
+# OS and editor noise
+.DS_Store
+.vscode/
